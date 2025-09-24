@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arogya Connect - Your Health, Our Track</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        .section-title {
+            @apply text-4xl font-extrabold text-center text-gray-800 mb-4;
+        }
+        .section-subtitle {
+            @apply text-gray-600 text-center max-w-2xl mx-auto mb-12;
+        }
+        .title-accent {
+            @apply w-24 h-1 bg-blue-600 mx-auto mb-10 rounded;
+        }
+        .feature-card, .testimonial-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .feature-card:hover, .testimonial-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        .faq-item details > summary {
+            list-style: none;
+            cursor: pointer;
+        }
+        .faq-item details > summary::-webkit-details-marker {
+            display: none;
+        }
+        .faq-item details .icon {
+            transition: transform 0.3s ease;
+        }
+        .faq-item details[open] .icon {
+            transform: rotate(45deg);
+        }
+        
+        /* Icon replacements using Unicode/CSS */
+        .icon-heart-pulse::before { content: "💓"; font-size: 1.5em; }
+        .icon-file-x::before { content: "📄❌"; font-size: 1.5em; }
+        .icon-messages-square::before { content: "💬"; font-size: 1.5em; }
+        .icon-banknote::before { content: "💵"; font-size: 1.5em; }
+        .icon-smartphone::before { content: "📱"; font-size: 1.5em; }
+        .icon-shield-check::before { content: "🛡️✓"; font-size: 1.5em; }
+        .icon-languages::before { content: "🌍"; font-size: 1.5em; }
+        .icon-user-plus::before { content: "👤➕"; font-size: 1.5em; }
+        .icon-log-in::before { content: "🚪➡️"; font-size: 1.5em; }
+        .icon-plus::before { content: "+"; font-size: 1.2em; font-weight: bold; }
+        .icon-facebook::before { content: "📘"; font-size: 1.2em; }
+        .icon-twitter::before { content: "🐦"; font-size: 1.2em; }
+        .icon-youtube::before { content: "📺"; font-size: 1.2em; }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#home" class="flex items-center space-x-3">
+                <span class="icon-heart-pulse h-8 w-8 text-blue-600"></span>
+                <div>
+                    <h1 class="text-xl font-bold text-gray-800">Arogya Connect</h1>
+                    <p class="text-xs text-gray-500">Your Health, Connected</p>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center space-x-8 text-sm">
+                <a href="#problem" class="text-gray-600 font-medium hover:text-blue-600">Challenges</a>
+                <a href="#solution" class="text-gray-600 font-medium hover:text-blue-600">Our Solution</a>
+                <a href="#about" class="text-gray-600 font-medium hover:text-blue-600">About</a>
+                <a href="#faq" class="text-gray-600 font-medium hover:text-blue-600">FAQ</a>
+            </div>
+            <a href="#get-started" class="bg-blue-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-blue-700 transition-colors text-sm">
+                Get Started
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-[60vh] text-white overflow-hidden">
+        <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070&auto=format&fit=crop');">
+            <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+        </div>
+        <div class="absolute inset-0 flex items-center justify-center">
+            <div class="text-center max-w-3xl px-4">
+                <h2 class="text-4xl md:text-5xl font-extrabold">Your Health Story, All in One Place.</h2>
+                <p class="mt-4 text-lg text-gray-200">A single, secure health record for migrant workers in Kerala. Accessible anytime, anywhere, in your language.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- The Problem Section -->
+    <section id="problem" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h3 class="section-title">We Understand Your Challenges</h3>
+            <div class="title-accent"></div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="text-center p-6">
+                    <span class="icon-file-x h-12 w-12 text-red-500 mx-auto mb-4 block"></span>
+                    <h4 class="text-xl font-semibold">Lost Records</h4>
+                    <p class="mt-2 text-gray-600">Paper prescriptions and reports get lost when you move, making it hard for new doctors to understand your health.</p>
+                </div>
+                <div class="text-center p-6">
+                    <span class="icon-messages-square h-12 w-12 text-yellow-500 mx-auto mb-4 block"></span>
+                    <h4 class="text-xl font-semibold">Language Barriers</h4>
+                    <p class="mt-2 text-gray-600">Explaining your medical history in a new place can be difficult, leading to confusion and improper care.</p>
+                </div>
+                <div class="text-center p-6">
+                    <span class="icon-banknote h-12 w-12 text-green-500 mx-auto mb-4 block"></span>
+                    <h4 class="text-xl font-semibold">Repeated Costs</h4>
+                    <p class="mt-2 text-gray-600">Without your history, doctors may need to repeat expensive tests, costing you time and money.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Solution Section -->
+    <section id="solution" class="py-20">
+        <div class="container mx-auto px-6">
+            <h3 class="section-title">Arogya Connect is Your Solution</h3>
+            <div class="title-accent"></div>
+            <p class="section-subtitle">We provide a free, simple, and secure digital platform to manage your health information, no matter where you are.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="feature-card bg-white p-8 rounded-lg shadow-lg text-center">
+                    <span class="icon-smartphone h-12 w-12 text-blue-600 mx-auto mb-4 block"></span>
+                    <h4 class="text-xl font-semibold">One Digital ID</h4>
+                    <p class="mt-2 text-gray-600">Register once with your mobile number to get a unique Health ID that stores all your records safely.</p>
+                </div>
+                <div class="feature-card bg-white p-8 rounded-lg shadow-lg text-center">
+                    <span class="icon-shield-check h-12 w-12 text-blue-600 mx-auto mb-4 block"></span>
+                    <h4 class="text-xl font-semibold">Always Accessible</h4>
+                    <p class="mt-2 text-gray-600">Doctors can instantly access your history with your consent, ensuring you get the right treatment every time.</p>
+                </div>
+                <div class="feature-card bg-white p-8 rounded-lg shadow-lg text-center">
+                    <span class="icon-languages h-12 w-12 text-blue-600 mx-auto mb-4 block"></span>
+                    <h4 class="text-xl font-semibold">In Your Language</h4>
+                    <p class="mt-2 text-gray-600">View your prescriptions and health alerts in your own language, with voice assistance to help you understand.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h3 class="section-title">Voices from the Community</h3>
+            <div class="title-accent"></div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="testimonial-card bg-gray-50 p-8 rounded-lg border border-gray-200">
+                    <p class="text-gray-600 italic">"For the first time, I don't have to carry a plastic bag of old papers. The doctor saw my whole history on the computer in seconds. It made me feel safe."</p>
+                    <div class="mt-4 text-right">
+                        <p class="font-bold">- Ram Kumar S.</p>
+                        <p class="text-sm text-gray-500">Construction Worker, Ernakulam</p>
+                    </div>
+                </div>
+                <div class="testimonial-card bg-gray-50 p-8 rounded-lg border border-gray-200">
+                    <p class="text-gray-600 italic">"Arogya Connect is a game-changer. I can see a patient's allergies and past treatments instantly. It reduces risk and helps me provide better, faster care."</p>
+                    <div class="mt-4 text-right">
+                        <p class="font-bold">- Dr. Priya Nair</p>
+                        <p class="text-sm text-gray-500">Physician, Kochi Health Camp</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20">
+        <div class="container mx-auto px-6">
+            <h3 class="section-title">About Arogya Connect</h3>
+            <div class="title-accent"></div>
+            <div class="flex flex-col md:flex-row items-center gap-12 max-w-6xl mx-auto">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1551884831-bbf3cdc64343?q=80&w=1938&auto=format&fit=crop" alt="Doctor and patient" class="rounded-lg shadow-lg">
+                </div>
+                <div class="md:w-1/2">
+                    <h4 class="text-2xl font-bold mb-4 text-gray-700">Our Mission: Health Equity for All</h4>
+                    <p class="text-gray-600 mb-4">Arogya Connect is a public health initiative designed to address the critical gap in healthcare for India's interstate migrant workers. We understand that a mobile workforce faces unique challenges, from lost records to language barriers. Our mission is to leverage technology to build an inclusive, equitable, and proactive healthcare system that leaves no one behind.</p>
+                    <p class="text-gray-600">Our platform ensures that every record is secure, standardized, and portable, empowering both patients and doctors with the information they need for better health outcomes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get Started Section -->
+    <section id="get-started" class="bg-white py-20">
+        <div class="container mx-auto px-6">
+            <h3 class="section-title">Get Started with Arogya Connect</h3>
+            <div class="title-accent"></div>
+            <p class="section-subtitle">Create your unique digital health ID to access your records or log in if you already have one.</p>
+            <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 p-8 rounded-lg border border-gray-200 text-center">
+                    <span class="icon-user-plus h-12 w-12 text-blue-600 mx-auto mb-4 block"></span>
+                    <h4 class="text-xl font-semibold mb-2">New User?</h4>
+                    <p class="text-gray-600 mb-6">Create your Arogya Connect ID with your mobile number to start.</p>
+                    <a href="#" class="bg-blue-600 text-white font-semibold px-8 py-3 rounded-lg hover:bg-blue-700 transition-colors">Register with Mobile</a>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg border border-gray-200 text-center">
+                    <span class="icon-log-in h-12 w-12 text-teal-600 mx-auto mb-4 block"></span>
+                    <h4 class="text-xl font-semibold mb-2">Already Registered?</h4>
+                    <p class="text-gray-600 mb-6">Log in with your Mobile & OTP to access your health records.</p>
+                    <a href="#" class="bg-teal-600 text-white font-semibold px-8 py-3 rounded-lg hover:bg-teal-700 transition-colors">Login with Mobile & OTP</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20">
+        <div class="container mx-auto px-6 max-w-3xl">
+            <h3 class="section-title">Frequently Asked Questions</h3>
+            <div class="title-accent"></div>
+            <div class="space-y-4">
+                <div class="faq-item bg-white p-4 rounded-lg shadow-sm">
+                    <details>
+                        <summary class="flex justify-between items-center font-semibold cursor-pointer">
+                            Is this service free for migrant workers?
+                            <span class="icon-plus h-5 w-5 icon text-blue-600"></span>
+                        </summary>
+                        <div class="mt-4 text-gray-600 text-sm">Yes, registration and access to your health records through Arogya Connect is completely free for all migrant workers in Kerala.</div>
+                    </details>
+                </div>
+                <div class="faq-item bg-white p-4 rounded-lg shadow-sm">
+                    <details>
+                        <summary class="flex justify-between items-center font-semibold cursor-pointer">
+                            Is my health data safe?
+                            <span class="icon-plus h-5 w-5 icon text-blue-600"></span>
+                        </summary>
+                        <div class="mt-4 text-gray-600 text-sm">Absolutely. Your data is encrypted and stored securely. We follow strict privacy standards, and only authorized medical professionals can access your records with your consent.</div>
+                    </details>
+                </div>
+                <div class="faq-item bg-white p-4 rounded-lg shadow-sm">
+                    <details>
+                        <summary class="flex justify-between items-center font-semibold cursor-pointer">
+                            What if I lose my phone or forget my ID?
+                            <span class="icon-plus h-5 w-5 icon text-blue-600"></span>
+                        </summary>
+                        <div class="mt-4 text-gray-600 text-sm">Your health record is safe. You can visit any participating health camp and verify your identity with your registered mobile number and Aadhaar to regain access to your account.</div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <span class="icon-heart-pulse h-8 w-8 text-blue-500"></span>
+                        <h4 class="font-bold text-lg">Arogya Connect</h4>
+                    </div>
+                    <p class="text-gray-400 text-sm">A digital health initiative for the migrant workers of Kerala.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#about" class="text-gray-400 hover:text-white">About</a></li>
+                        <li><a href="#solution" class="text-gray-400 hover:text-white">Our Solution</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Contact Us</h4>
+                    <p class="text-gray-400 text-sm">Health Directorate, Kerala</p>
+                    <p class="text-gray-400 text-sm mt-2">Email: contact@arogyaconnect.in</p>
+                    <p class="text-gray-400 text-sm">Helpline: 1800-123-4567</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <span class="icon-facebook h-6 w-6"></span>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <span class="icon-twitter h-6 w-6"></span>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <span class="icon-youtube h-6 w-6"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-gray-700 pt-6 text-center text-sm text-gray-400">
+                <p>&copy; 2025 Arogya Connect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
